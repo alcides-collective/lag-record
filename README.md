@@ -25,3 +25,13 @@ https://hole.cert.pl/domains/v2/).
 A domain named in `reveals.csv` is one that CERT Polska listed; the listing is CERT Polska's assessment. LAG is
 independent and is not affiliated with, endorsed or supported by NASK or CERT Polska. Method:
 https://lag.jakubdudek.com/method
+
+## Freezes
+
+Each model is frozen before it is scored: the file's SHA-256 and the commit of LAG's code that holds it are
+written here before the race starts, and the model does not change while it runs. A new model is a new
+freeze, scored separately.
+
+| Model | SHA-256 of the file | LAG commit | Race counts list entries after |
+|---|---|---|---|
+| `lag-2026-12-06.joblib` | `45fa783a0e38692c4d3be0b3c597e6b68af1ead5680b88bdd48ea5247075a505` | `a5742ab0d31a3172465dc0a838d072045e3f1cd9` | 2026-12-06 14:05:00 UTC (unix 1796565900) |
